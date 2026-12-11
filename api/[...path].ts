@@ -1,4 +1,5 @@
 import express from "express";
+import type { Request, Response } from "express";
 import { createExpressMiddleware } from "@trpc/server/adapters/express";
 import { appRouter } from "../server/routers";
 import { createContext } from "../server/_core/context";
@@ -23,4 +24,6 @@ app.use(
   }),
 );
 
-export default app;
+export default function handler(req: Request, res: Response) {
+  return app(req, res);
+}
