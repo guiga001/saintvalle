@@ -11,7 +11,7 @@
 
 - Cabeçalho com logotipo, Início, Todos os produtos, Bonés, Bermudas & Shorts, Slides, Calças Jeans, Camisetas, Polos, Suéteres, Moletons, ícone de pesquisa e sacola. Responsivo com menu mobile elegante.
 - Banner principal com “ELEVATE YOUR STYLE.”, texto secundário “Descubra uma seleção de peças que traduzem elegância, autenticidade e estilo.” e botão “EXPLORAR COLEÇÃO”; fotografia editorial masculina.
-- Seções: THE SAINT VALLE SELECTION (destaques), categorias (8), mais vendidos, novidades, nossa identidade, newsletter, Instagram configurável, rodapé completo (contato, categorias, atendimento, políticas).
+- Seções: THE SAINT VALLE SELECTION (destaques), categorias (8), mais vendidos, novidades, nossa identidade, newsletter, Instagram configurável na página inicial e rodapé com categorias, WhatsApp/atendimento e endereço (sem link de Instagram, e-mail ou seção Políticas).
 
 ## Catálogo
 
