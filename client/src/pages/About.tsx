@@ -4,8 +4,8 @@ import Seo from "@/components/Seo";
 import { Reveal } from "@/components/shop/Section";
 import { BRAND } from "@shared/shop";
 
-const IDENTITY = "/manus-storage/public/async-images/HB4aLLYZSsBCMaZX5kETMi/image-2.webp";
-const EDITORIAL = "/manus-storage/public/async-images/HB4aLLYZSsBCMaZX5kETMi/image-3.webp";
+const IDENTITY = "/campaign/brand-identity.webp";
+const EDITORIAL = "/campaign/editorial.webp";
 
 const PRINCIPLES = [
   {

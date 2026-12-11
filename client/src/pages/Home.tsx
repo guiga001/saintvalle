@@ -7,9 +7,9 @@ import { BRAND, CATEGORY_LIST, WHATSAPP_URL } from "@shared/shop";
 import { trpc } from "@/lib/trpc";
 import type { ProductDto } from "@/lib/types";
 
-const HERO = "/manus-storage/public/async-images/HB4aLLYZSsBCMaZX5kETMi/image-1.webp";
-const IDENTITY = "/manus-storage/public/async-images/HB4aLLYZSsBCMaZX5kETMi/image-2.webp";
-const EDITORIAL = "/manus-storage/public/async-images/HB4aLLYZSsBCMaZX5kETMi/image-3.webp";
+const HERO = "/campaign/home-hero.webp";
+const IDENTITY = "/campaign/brand-identity.webp";
+const EDITORIAL = "/campaign/editorial.webp";
 
 function ProductSkeleton() {
   return (
