@@ -1,0 +1,1 @@
+ALTER TABLE `products` MODIFY COLUMN `category` enum('bones','bermudas','slides','jeans','camisetas','polos','sueteres','moletons') NOT NULL;

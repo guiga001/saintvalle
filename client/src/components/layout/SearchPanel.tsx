@@ -98,12 +98,18 @@ export default function SearchPanel({ onClose }: { onClose: () => void }) {
                       }}
                       className="group flex w-full items-center gap-5 py-4 text-left"
                     >
-                      <img
-                        src={product.images[0]}
-                        alt={product.name}
-                        className="h-16 w-14 shrink-0 bg-white object-cover"
-                        loading="lazy"
-                      />
+                      {product.images[0] ? (
+                        <img
+                          src={product.images[0]}
+                          alt={product.name}
+                          className="h-16 w-14 shrink-0 bg-white object-cover"
+                          loading="lazy"
+                        />
+                      ) : (
+                        <span className="flex h-16 w-14 shrink-0 items-center justify-center bg-sand/40 px-1 text-center text-[8px] uppercase tracking-wider text-stone">
+                          Foto pendente
+                        </span>
+                      )}
                       <span className="flex-1">
                         <span className="block text-[10px] uppercase tracking-[0.2em] text-stone">{product.brand}</span>
                         <span className="mt-0.5 block font-serif text-xl leading-tight">{product.name}</span>

@@ -15,6 +15,13 @@
       "when": 1797019834049,
       "tag": "0001_fluffy_prodigy",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1797028255305,
+      "tag": "0002_add-jeans-sweaters-hoodies-categories",
+      "breakpoints": true
     }
   ]
 }

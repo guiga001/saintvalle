@@ -36,14 +36,14 @@ export default function Home() {
     <>
       <Seo
         title="SAINT VALLE — Moda masculina premium"
-        description="Boutique digital de moda masculina premium: bonés, bermudas, slides, camisetas e polos com curadoria discreta e atendimento pessoal pelo WhatsApp."
+        description="Boutique digital de moda masculina premium: bonés, bermudas, slides, jeans, camisetas, polos, suéteres e moletons com curadoria discreta e atendimento pessoal pelo WhatsApp."
         image={HERO}
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "ClothingStore",
           name: "SAINT VALLE",
           description:
-            "Boutique de moda masculina premium com curadoria de bonés, bermudas, shorts, slides, camisetas e polos.",
+            "Boutique de moda masculina premium com curadoria de bonés, bermudas, shorts, slides, jeans, camisetas, polos, suéteres e moletons.",
           url: window.location.origin,
           image: `${window.location.origin}${HERO}`,
           telephone: `+${BRAND.whatsappNumber}`,
@@ -54,7 +54,7 @@ export default function Home() {
             addressCountry: "BR",
           },
           sameAs: [BRAND.instagramUrl],
-          priceRange: "R$ 119,90 – R$ 319,90",
+          priceRange: "R$ 119,90 – R$ 799,90",
         }}
       />
 
@@ -95,7 +95,7 @@ export default function Home() {
                 <div className="mt-14 hidden items-center gap-4 lg:flex">
                   <span className="h-px w-14 bg-ink/25" />
                   <p className="text-[10px] uppercase leading-relaxed tracking-[0.2em] text-stone">
-                    27 peças selecionadas
+                    {list.length} peças selecionadas
                     <br />
                     Envio para todo o Brasil
                   </p>
@@ -162,9 +162,9 @@ export default function Home() {
       <section className="bg-sand/35">
         <div className="container py-16 lg:py-24">
           <Reveal>
-            <SectionHeading overline="Explore por categoria" title="Cinco caminhos para o mesmo estilo" />
+            <SectionHeading overline="Explore por categoria" title="Uma seleção para cada ocasião" />
           </Reveal>
-          <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-5">
+          <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
             {CATEGORY_LIST.map((category, i) => {
               const image = categoryImage(category.slug);
               return (

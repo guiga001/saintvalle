@@ -1,0 +1,16 @@
+# Pesquisa PortalDrop — bonés, bermuda e slides
+
+**Verificação:** 11/12/2026. **Escopo:** buscas públicas individuais no site do fornecedor; não foi usado marketplace ou imagem externa. As páginas retornadas informaram “Desculpe, não encontramos nenhum resultado” e não exibiram anúncios, títulos de produto ou galerias para os termos pesquisados. Portanto não foi possível confirmar URL de anúncio, modelo/cor, opções de tamanho ou imagem original. Os preços abaixo são os preços finais informados na solicitação, não evidências do fornecedor e não foram pesquisados custos.
+
+| Nº | Nome procurado (preço final informado) | URL exata do anúncio | Título mostrado | Cor/modelo evidenciados | Tamanhos mostrados | Imagem original da galeria | Status | Evidência concreta + URL-fonte |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Boné Polo Ralph Lauren Classic Black — R$ 269,90 | — | — | Não comprovados | N/A | — | PENDENTE | Busca PortalDrop exibiu “não encontramos nenhum resultado para ‘Boné Polo Ralph Lauren Classic Black’”. Fonte: https://www.portaldrop.com.br/busca?search=Bon%C3%A9%20Polo%20Ralph%20Lauren%20Classic%20Black |
+| 2 | Boné Polo Ralph Lauren Essential Blue — R$ 119,90 | — | — | Não comprovados | N/A | — | PENDENTE | Busca PortalDrop exibiu “não encontramos nenhum resultado para ‘Boné Polo Ralph Lauren Essential Blue’”. Fonte: https://www.portaldrop.com.br/busca?search=Bon%C3%A9%20Polo%20Ralph%20Lauren%20Essential%20Blue |
+| 3 | Boné Polo Ralph Lauren Classic Blue — R$ 269,90 | — | — | Não comprovados | N/A | — | PENDENTE | Busca PortalDrop pelo termo “Classic Blue” exibiu “não encontramos nenhum resultado”. Não há anúncio/foto que permita comparar com o item nº 2; os bonés azuis não podem ser mesclados nem identificados como distintos com a evidência disponível. Fonte: https://www.portaldrop.com.br/busca?search=Classic%20Blue |
+| 4 | Bermuda Short Polo Ralph Lauren Classic Blue — R$ 119,90 | — | — | Não comprovados | Não mostrados | — | PENDENTE | Busca PortalDrop exibiu “não encontramos nenhum resultado para ‘Bermuda Short Polo Ralph Lauren Classic Blue’”. Fonte: https://www.portaldrop.com.br/busca?search=Bermuda%20Short%20Polo%20Ralph%20Lauren%20Classic%20Blue |
+| 5 | Chinelo Slide Hugo Boss Black & Cream (preto com logo creme) — R$ 119,90 | — | — | Não comprovados | Não mostrados | — | PENDENTE | Busca PortalDrop exibiu “não encontramos nenhum resultado para ‘Hugo Boss Slide Black Cream’”. Fonte: https://www.portaldrop.com.br/busca?search=Hugo%20Boss%20Slide%20Black%20Cream |
+| 6 | Chinelo Slide Hugo Boss Pure White — R$ 119,90 | — | — | Não comprovados | Não mostrados | — | PENDENTE | Busca PortalDrop exibiu “não encontramos nenhum resultado para ‘Hugo Boss Slide Pure White’”. Fonte: https://www.portaldrop.com.br/busca?search=Hugo%20Boss%20Slide%20Pure%20White |
+
+## Limitação e conclusão
+
+O site principal abriu e o buscador público respondeu normalmente; não houve sinal de bloqueio ou exigência de login durante as buscas. As seis consultas não retornaram anúncios. Por isso, nenhum URL de anúncio ou imagem de produto foi atribuído, nenhum tamanho foi presumido, e todos os itens ficam **PENDENTE** até existir evidência pública correspondente. Em particular, a divergência entre os bonés azuis nº 2 e nº 3 permanece sem resolução, sem inferir que sejam o mesmo item ou itens diferentes.

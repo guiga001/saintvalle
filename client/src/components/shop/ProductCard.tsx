@@ -25,8 +25,8 @@ export default function ProductCard({ product, priority = false, compact = false
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.035]"
               />
             ) : (
-              <div className="absolute inset-0 flex items-center justify-center bg-sand/40 text-xs text-stone">
-                Foto em breve
+              <div className="absolute inset-0 flex items-center justify-center bg-sand/40 px-4 text-center text-xs text-stone">
+                Imagem original pendente de confirmação
               </div>
             )}
             {second && (

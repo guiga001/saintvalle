@@ -1,5 +1,6 @@
 import { COOKIE_NAME } from "@shared/const";
 import { CATALOG } from "@shared/catalog";
+import { CATEGORIES } from "../drizzle/schema";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 import { getSessionCookieOptions } from "./_core/cookies";
@@ -45,7 +46,7 @@ function listFallbackProducts(input: {
   return input.limit ? result.slice(0, input.limit) : result;
 }
 
-const categoryEnum = z.enum(["bones", "bermudas", "slides", "camisetas", "polos"]);
+const categoryEnum = z.enum(CATEGORIES);
 
 const productInput = z.object({
   slug: z

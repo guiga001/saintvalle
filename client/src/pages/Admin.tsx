@@ -261,13 +261,19 @@ export default function Admin() {
                     <tr key={product.id}>
                       <td className="px-4 py-3">
                         <div className="flex items-center gap-3">
-                          <img
-                            src={product.images[0]}
-                            alt=""
-                            aria-hidden
-                            className="h-12 w-10 bg-white object-cover"
-                            loading="lazy"
-                          />
+                          {product.images[0] ? (
+                            <img
+                              src={product.images[0]}
+                              alt=""
+                              aria-hidden
+                              className="h-12 w-10 bg-white object-cover"
+                              loading="lazy"
+                            />
+                          ) : (
+                            <span className="flex h-12 w-10 items-center justify-center bg-sand/40 px-1 text-center text-[8px] text-stone">
+                              Sem foto
+                            </span>
+                          )}
                           <div>
                             <p className="font-medium">{product.name}</p>
                             <p className="text-[11px] text-stone">
@@ -278,7 +284,7 @@ export default function Admin() {
                       </td>
                       <td className="px-4 py-3 text-stone">{CATEGORY_LABEL[product.category]}</td>
                       <td className="px-4 py-3 price-tabular">{formatPrice(product.priceCents)}</td>
-                      <td className="px-4 py-3 text-stone">{product.sizes.join(", ")}</td>
+                      <td className="px-4 py-3 text-stone">{product.sizes.length ? product.sizes.join(", ") : "A confirmar"}</td>
                       <td className="px-4 py-3">
                         <div className="flex flex-wrap gap-1">
                           <span
@@ -288,6 +294,11 @@ export default function Admin() {
                           >
                             {product.active ? "Ativo" : "Oculto"}
                           </span>
+                          {(!product.images.length || !product.sizes.length) && (
+                            <span className="bg-sand px-2 py-0.5 text-[9px] uppercase tracking-[0.12em] text-stone">
+                              Dados pendentes
+                            </span>
+                          )}
                           {product.featured && (
                             <span className="border border-line px-2 py-0.5 text-[9px] uppercase tracking-[0.12em]">
                               Destaque

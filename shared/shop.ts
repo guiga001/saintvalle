@@ -11,7 +11,7 @@ export const BRAND = {
 
 export const WHATSAPP_URL = `https://wa.me/${BRAND.whatsappNumber}`;
 
-export type CategorySlug = "bones" | "bermudas" | "slides" | "camisetas" | "polos";
+export type CategorySlug = "bones" | "bermudas" | "slides" | "jeans" | "camisetas" | "polos" | "sueteres" | "moletons";
 
 export const CATEGORY_LIST: {
   slug: CategorySlug;
@@ -24,36 +24,57 @@ export const CATEGORY_LIST: {
     slug: "bones",
     name: "Bonés",
     shortName: "Bonés",
-    description: "Silhuetas clássicas em algodão, para completar o look com discrição.",
+    description: "Silhuetas clássicas para completar o visual com discrição.",
     index: "01",
   },
   {
     slug: "bermudas",
     name: "Bermudas & Shorts",
     shortName: "Bermudas",
-    description: "Alfaiataria leve e sarja para os dias de sol, do clube ao fim de tarde.",
+    description: "Peças versáteis para os dias de sol, do clube ao fim de tarde.",
     index: "02",
   },
   {
     slug: "slides",
     name: "Slides",
     shortName: "Slides",
-    description: "Conforto à beira da piscina, com a assinatura das casas italianas.",
+    description: "Modelos descontraídos para acompanhar os dias de sol.",
     index: "03",
+  },
+  {
+    slug: "jeans",
+    name: "Calças Jeans",
+    shortName: "Jeans",
+    description: "Denim em lavagens e tons selecionados para atravessar estações.",
+    index: "04",
   },
   {
     slug: "camisetas",
     name: "Camisetas",
     shortName: "Camisetas",
-    description: "Básicos bem resolvidos — algodão encorpado, caimento limpo.",
-    index: "04",
+    description: "Básicos bem resolvidos, com visual limpo e versátil.",
+    index: "05",
   },
   {
     slug: "polos",
     name: "Polos",
     shortName: "Polos",
-    description: "O preppy atemporal, em tons profundos e caimento estruturado.",
-    index: "05",
+    description: "O preppy atemporal em uma seleção de tons versáteis.",
+    index: "06",
+  },
+  {
+    slug: "sueteres",
+    name: "Suéteres",
+    shortName: "Suéteres",
+    description: "Camadas clássicas para composições de clima ameno.",
+    index: "07",
+  },
+  {
+    slug: "moletons",
+    name: "Moletons",
+    shortName: "Moletons",
+    description: "Peças casuais em uma paleta discreta e atemporal.",
+    index: "08",
   },
 ];
 

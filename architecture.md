@@ -5,7 +5,7 @@
 - **Frontend:** React 19 + Vite + Tailwind 4 + wouter (rotas), tRPC client, TanStack Query.
 - **Backend:** Express + tRPC (`server/routers.ts`), Drizzle ORM sobre MySQL gerenciado.
 - **Autenticação:** Manus OAuth (template `web-db-user`); papel `admin` liberado para o proprietário do projeto (`OWNER_OPEN_ID`) e para usuários promovidos no banco.
-- **Imagens de produto:** baixadas do catálogo público do fornecedor e servidas localmente em `client/public/products/` (WebP otimizado), evitando hotlink e garantindo carregamento rápido.
+- **Imagens de produto:** baixadas do catálogo público do fornecedor e servidas localmente em `client/public/products/` (WebP otimizado), evitando hotlink e garantindo carregamento rápido. Novas fotos só entram após confirmar marca, modelo e cor no anúncio; itens sem correspondência ficam sem foto substituta.
 - **Pedidos:** checkout via WhatsApp (link `wa.me` com mensagem montada no cliente). O pedido também é registrado no banco (`orders`) para consulta no painel, sem expor custos internos.
 - **Deploy:** container Docker (`pnpm build` → `node dist/index.js`), health check `/api/health`.
 
@@ -20,9 +20,9 @@ client/src/
 server/
   routers.ts      catálogo público + pedidos + admin (CRUD de produtos/pedidos)
   db.ts           consultas Drizzle
-  seed.ts         carga inicial do catálogo (idempotente)
+  seed.ts         inclusão incremental dos itens ausentes do catálogo (idempotente, preserva linhas existentes)
 shared/
-  catalog.ts      dados-fonte dos 27 produtos (nome, marca, cor, preço, imagens, tamanhos)
+  catalog.ts      dados-fonte do catálogo (nome, marca, cor, preço, imagens, tamanhos)
   const.ts        categorias, WhatsApp, marca
 drizzle/schema.ts produtos, imagens/tamanhos (JSON), pedidos
 ```

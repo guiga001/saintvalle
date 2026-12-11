@@ -28,6 +28,7 @@ export default function ProductDetail() {
   );
 
   const product = (data as ProductDto | undefined) ?? FALLBACK_CATALOG.find(item => item.slug === params.slug);
+  const purchasePending = Boolean(product && (!product.images.length || !product.sizes.length));
   const relatedProducts = related?.length
     ? related
     : product
@@ -83,7 +84,7 @@ export default function ProductDetail() {
         "@type": "Offer",
         priceCurrency: "BRL",
         price: (product.priceCents / 100).toFixed(2),
-        availability: "https://schema.org/InStock",
+        ...(!purchasePending && { availability: "https://schema.org/InStock" }),
         url: `${window.location.origin}/produto/${product.slug}`,
       },
     };
@@ -162,7 +163,10 @@ export default function ProductDetail() {
                   loading="eager"
                 />
               ) : (
-                <div className="flex h-full items-center justify-center text-sm text-stone">Foto em breve</div>
+                <div className="flex h-full flex-col items-center justify-center gap-2 bg-sand/20 px-8 text-center text-sm text-stone">
+                  <span>Imagem original pendente</span>
+                  <span className="text-xs">Aguardando confirmação no PortalDrop</span>
+                </div>
               )}
               {product.isNew && (
                 <span className="absolute left-4 top-4 bg-paper px-2.5 py-1 text-[9px] uppercase tracking-[0.18em]">
@@ -222,7 +226,7 @@ export default function ProductDetail() {
                     </button>
                   )}
                   <span className="text-[10px] uppercase tracking-[0.16em] text-stone">
-                    {product.sizes.length === 1 ? "Tamanho único" : `${product.sizes.length} opções`}
+                    {purchasePending ? "A confirmar no fornecedor" : product.sizes.length === 1 ? "Tamanho único" : `${product.sizes.length} opções`}
                   </span>
                 </div>
               </div>
@@ -245,6 +249,11 @@ export default function ProductDetail() {
                     {s}
                   </button>
                 ))}
+                {purchasePending && (
+                  <p className="w-full text-xs leading-relaxed text-stone">
+                    Foto original e tamanhos ainda não foram confirmados. Consulte a disponibilidade pelo WhatsApp.
+                  </p>
+                )}
               </div>
               {error && <p className="mt-3 text-xs text-destructive">{error}</p>}
             </div>
@@ -273,20 +282,27 @@ export default function ProductDetail() {
             </div>
 
             <div className="mt-8 space-y-3">
-              <button type="button" onClick={handleAdd} className="btn-ink w-full">
-                Adicionar à sacola
+              <button
+                type="button"
+                onClick={handleAdd}
+                disabled={purchasePending}
+                className="btn-ink w-full disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {purchasePending ? "Aguardando confirmação" : "Adicionar à sacola"}
               </button>
               <a
                 href={whatsAppRawLink(
-                  `Olá! Gostaria de comprar ${product.name} (${product.color}) na SAINT VALLE.${
-                    size ? `\nTamanho: ${size}` : ""
-                  }\nQuantidade: ${quantity}\nValor unitário: ${formatPrice(product.priceCents)}`,
+                  purchasePending
+                    ? `Olá! Tenho interesse em ${product.name} (${product.color}) na SAINT VALLE. O anúncio correspondente, a foto original e os tamanhos ainda estão pendentes de confirmação. Pode verificar a disponibilidade antes da compra?\nQuantidade desejada: ${quantity}\nPreço informado: ${formatPrice(product.priceCents)}`
+                    : `Olá! Gostaria de comprar ${product.name} (${product.color}) na SAINT VALLE.${
+                        size ? `\nTamanho: ${size}` : ""
+                      }\nQuantidade: ${quantity}\nValor unitário: ${formatPrice(product.priceCents)}`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline w-full"
               >
-                Comprar pelo WhatsApp
+                {purchasePending ? "Consultar e comprar pelo WhatsApp" : "Comprar pelo WhatsApp"}
               </a>
             </div>
 
@@ -297,7 +313,9 @@ export default function ProductDetail() {
               </li>
               <li className="flex items-start gap-3">
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.25} />
-                Tamanhos exibidos conforme a disponibilidade atual. Peças em poucas unidades.
+                {purchasePending
+                  ? "Produto incluído com preço informado; disponibilidade, foto e tamanhos aguardam confirmação do fornecedor."
+                  : "Tamanhos exibidos conforme a disponibilidade atual. Peças em poucas unidades."}
               </li>
             </ul>
 
@@ -310,7 +328,7 @@ export default function ProductDetail() {
                 <p>{product.description}</p>
                 <p className="mt-3">
                   Marca: {product.brand} · Categoria: {CATEGORY_LABEL[product.category]} · Tamanhos disponíveis:{" "}
-                  {product.sizes.join(", ")}.
+                  {purchasePending ? "Pendente de confirmação no fornecedor." : `${product.sizes.join(", ")}.`}
                 </p>
               </div>
             </details>

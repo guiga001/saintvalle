@@ -9,15 +9,15 @@
 
 ## Navegação
 
-- Cabeçalho com logotipo, Início, Todos os produtos, Bonés, Bermudas & Shorts, Slides, Camisetas, Polos, ícone de pesquisa e sacola. Responsivo com menu mobile elegante.
+- Cabeçalho com logotipo, Início, Todos os produtos, Bonés, Bermudas & Shorts, Slides, Calças Jeans, Camisetas, Polos, Suéteres, Moletons, ícone de pesquisa e sacola. Responsivo com menu mobile elegante.
 - Banner principal com “ELEVATE YOUR STYLE.”, texto secundário “Descubra uma seleção de peças que traduzem elegância, autenticidade e estilo.” e botão “EXPLORAR COLEÇÃO”; fotografia editorial masculina.
-- Seções: THE SAINT VALLE SELECTION (destaques), categorias (5), mais vendidos, novidades, nossa identidade, newsletter, Instagram configurável, rodapé completo (contato, categorias, atendimento, políticas).
+- Seções: THE SAINT VALLE SELECTION (destaques), categorias (8), mais vendidos, novidades, nossa identidade, newsletter, Instagram configurável, rodapé completo (contato, categorias, atendimento, políticas).
 
 ## Catálogo
 
-- Exatamente 27 produtos, sem duplicatas, com nomes e preços finais definidos pelo cliente (preços do fornecedor nunca aparecem).
-- Categorias e contagem: Bonés 3, Bermudas & Shorts 6, Slides 5, Camisetas 11, Polos 2.
-- Imagens reais do fornecedor (Portal Drop), conferindo marca, cor e modelo; imagem exata por produto, galeria quando houver. Sem imagens genéricas ou inventadas. Produto sem correspondência exata fica sinalizado para revisão.
+- Preservar os 27 produtos existentes e cadastrar os 30 produtos especificados, com os preços finais informados pelo cliente; nunca exibir custos do fornecedor. Produtos com duplicidade plausível ficam ocultos até a confirmação.
+- Categorias: Bonés, Bermudas & Shorts, Slides, Calças Jeans, Camisetas, Polos, Suéteres e Moletons. Produto pendente de correspondência exata, foto ou tamanho do fornecedor deve ser identificado e não pode receber informação substituta.
+- Imagens reais do fornecedor (Portal Drop), conferindo marca, cor e modelo; imagem exata por produto, galeria quando houver. Sem imagens genéricas ou inventadas. Sem foto ou tamanho confirmado, a sacola fica indisponível para esse item e o WhatsApp oferece consulta; produtos com duplicidade plausível ficam fora da vitrine até revisão.
 - Página individual por produto: galeria, nome, preço, descrição em PT-BR sem inventar tecidos/composição, tamanhos reais, quantidade, adicionar à sacola, comprar pelo WhatsApp, relacionados.
 
 ## Tamanhos e quantidades

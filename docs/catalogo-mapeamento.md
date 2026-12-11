@@ -42,3 +42,40 @@ Todos os 27 produtos foram conferidos individualmente no catálogo público do f
 - Tamanhos exibidos refletem somente as opções listadas na página de cada produto no fornecedor.
 - 14 páginas do fornecedor trazem tabela de medidas entre as fotos; elas foram separadas da galeria e aparecem no link "Guia de medidas" da página de produto (`/products/<slug>-guia.webp`).
 - Short Sarja PRL Classic White: as fotos do produto sobre madeira (frente e costas) são as principais, por mostrarem o branco real da peça; a foto no modelo tem balanço de cor azulado e ficou como terceira imagem.
+
+## Novos itens — verificação PortalDrop pendente
+
+Foram incluídos no catálogo-fonte com o preço final informado, categoria e identificadores próprios. A pesquisa pública não comprovou correspondência exata de anúncio/imagem/tamanhos para nenhum dos 30 itens; por isso não foram atribuídas URLs de fornecedor, imagens ou tamanhos. Os itens sem risco de duplicidade aparecem com aviso de pendência; a compra em sacola fica bloqueada até haver foto e tamanhos confirmados, com contato de consulta pelo WhatsApp. Os dois bonés azuis ficam ocultos até a divergência ser resolvida; a camiseta Armani Essential Blue fica oculta por possível duplicidade com a Camiseta Armani Classic Blue já existente.
+
+| Nº | Produto | Categoria | Preço de venda | Imagem / anúncio | Tamanhos | Observação |
+|---:|---|---|---:|---|---|---|
+| 1 | Boné Polo Ralph Lauren Classic Black | bones | R$ 269,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 2 | Boné Polo Ralph Lauren Essential Blue | bones | R$ 119,90 | Pendente — sem URL exata comprovada | Pendente | Oculto: possível duplicidade com item 3 |
+| 3 | Boné Polo Ralph Lauren Classic Blue | bones | R$ 269,90 | Pendente — sem URL exata comprovada | Pendente | Oculto: possível duplicidade com item 2 |
+| 4 | Bermuda Short Polo Ralph Lauren Classic Blue | bermudas | R$ 119,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 5 | Chinelo Slide Hugo Boss Black & Cream (preto com logo creme) | slides | R$ 119,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 6 | Chinelo Slide Hugo Boss Pure White | slides | R$ 119,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 7 | Calça Jeans Polo Ralph Lauren Classic Denim | jeans | R$ 479,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 8 | Calça Jeans Diesel Essential Denim | jeans | R$ 479,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 9 | Calça Jeans Tommy Hilfiger Classic Denim | jeans | R$ 269,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 10 | Calça Jeans Armani Classic Denim | jeans | R$ 269,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 11 | Calça Jeans Calvin Klein Classic Denim | jeans | R$ 269,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 12 | Camiseta Calvin Klein Essential Off White | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 13 | Camiseta Calvin Klein Essential Red | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 14 | Camiseta Reserva Essential Blue | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 15 | Camiseta Lacoste Essential Red | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 16 | Camiseta Polo Ralph Lauren Essential Khaki | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 17 | Camiseta Armani Essential Blue | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Oculta: possível duplicidade com Armani Classic Blue existente |
+| 18 | Camiseta Polo Ralph Lauren Essential Black | camisetas | R$ 179,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 19 | Camiseta Aramis Essential Black | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 20 | Camiseta Polo Ralph Lauren Essential Blue | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 21 | Camiseta Zara Essential Green | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 22 | Camiseta Zara Essential Grey | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 23 | Camiseta Tommy Hilfiger Essential Grey | camisetas | R$ 159,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 24 | Suéter Polo Ralph Lauren Classic Black | sueteres | R$ 479,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 25 | Suéter Lacoste Classic Blue | sueteres | R$ 299,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 26 | Suéter Lacoste Classic Red | sueteres | R$ 289,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 27 | Suéter Reserva Classic Black | sueteres | R$ 479,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 28 | Suéter Tommy Hilfiger Classic Black | sueteres | R$ 289,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 29 | Suéter Hugo Boss Essential White | sueteres | R$ 799,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |
+| 30 | Moletom Hugo Boss Essential Red | moletons | R$ 619,90 | Pendente — sem URL exata comprovada | Pendente | Não verificado no fornecedor |

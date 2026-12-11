@@ -18,7 +18,7 @@ export const users = mysqlTable("users", {
 export type User = typeof users.$inferSelect;
 export type InsertUser = typeof users.$inferInsert;
 
-export const CATEGORIES = ["bones", "bermudas", "slides", "camisetas", "polos"] as const;
+export const CATEGORIES = ["bones", "bermudas", "slides", "jeans", "camisetas", "polos", "sueteres", "moletons"] as const;
 
 export const products = mysqlTable("products", {
   id: int("id").autoincrement().primaryKey(),

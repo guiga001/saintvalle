@@ -72,7 +72,7 @@ export default function Header() {
               <Wordmark className="text-[15px] sm:text-[17px] lg:text-[19px]" />
             </Link>
 
-            <nav className="hidden items-center justify-center gap-7 lg:flex">
+            <nav className="hidden items-center justify-center gap-3 xl:gap-5 lg:flex">
               {NAV.map(item => {
                 const active =
                   item.href === "/" ? location === "/" : location === item.href || location.startsWith(`${item.href}/`);
@@ -80,7 +80,7 @@ export default function Header() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="link-underline text-[11px] font-medium uppercase tracking-[0.16em] text-ink/80 transition hover:text-ink"
+                    className="link-underline whitespace-nowrap text-[9px] font-medium uppercase tracking-[0.08em] text-ink/80 transition hover:text-ink xl:text-[10px] xl:tracking-[0.1em]"
                     data-active={active}
                   >
                     {item.label}

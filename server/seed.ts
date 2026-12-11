@@ -1,16 +1,14 @@
 import { CATALOG } from "../shared/catalog";
-import { countProducts, seedCatalog } from "./db";
+import { seedCatalog } from "./db";
 
 /**
- * Carrega o catálogo oficial na primeira execução.
+ * Garante que todo produto do catálogo oficial exista no banco.
  * Idempotente: produtos já existentes (mesmo slug) são preservados.
  */
 export async function ensureCatalogSeeded(): Promise<void> {
   try {
-    const total = await countProducts();
-    if (total > 0) return;
     const result = await seedCatalog(CATALOG);
-    console.log(`[Seed] Catálogo carregado: ${result.inserted} produtos.`);
+    if (result.inserted > 0) console.log(`[Seed] Novos produtos carregados: ${result.inserted}.`);
   } catch (error) {
     console.error("[Seed] Não foi possível carregar o catálogo:", error);
   }

@@ -6,12 +6,12 @@ export default function Products() {
     <>
       <Seo
         title="Todos os produtos"
-        description="A coleção completa SAINT VALLE: bonés, bermudas, shorts, slides, camisetas e polos das principais casas de moda, selecionados peça por peça."
+        description="A coleção completa SAINT VALLE: bonés, bermudas, slides, denim, camisetas, polos, suéteres e moletons selecionados peça por peça."
       />
       <CatalogView
         overline="Coleção completa"
         title="Todos os produtos"
-        description="Vinte e sete peças escolhidas à mão — bonés, bermudas, shorts, slides, camisetas e polos que conversam entre si. Filtre por marca, categoria ou preço e monte o seu guarda-roupa de verão."
+        description="Peças escolhidas à mão — bonés, bermudas, slides, denim, camisetas, polos, suéteres e moletons que conversam entre si. Filtre por marca, categoria ou preço e monte o seu guarda-roupa."
       />
     </>
   );
