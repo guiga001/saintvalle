@@ -55,14 +55,16 @@ export default function ProductCard({ product, priority = false, compact = false
         </div>
 
         <div className="pt-4">
-          <div className="flex items-baseline justify-between gap-3">
-            <p className="min-w-0 truncate text-[9px] uppercase tracking-[0.12em] text-stone sm:tracking-[0.22em]">
-              {product.brand}
-            </p>
+          <div className="hidden items-baseline justify-between gap-3 sm:flex">
+            <p className="min-w-0 truncate text-[9px] uppercase tracking-[0.22em] text-stone">{product.brand}</p>
             <p className="price-tabular whitespace-nowrap text-sm">{formatPrice(product.priceCents)}</p>
           </div>
+          <p className="text-[9px] uppercase tracking-[0.16em] text-stone sm:hidden">{product.brand}</p>
           <h3 className="mt-1 font-serif text-lg leading-snug sm:text-xl">{product.name}</h3>
-          <p className="mt-1 text-[11px] text-stone">{product.color}</p>
+          <div className="mt-1 flex items-baseline justify-between gap-3">
+            <p className="text-[11px] text-stone">{product.color}</p>
+            <p className="price-tabular whitespace-nowrap text-sm sm:hidden">{formatPrice(product.priceCents)}</p>
+          </div>
         </div>
       </Link>
     </article>
