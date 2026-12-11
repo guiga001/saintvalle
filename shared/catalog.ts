@@ -526,10 +526,11 @@ export const CATALOG: InsertProduct[] = [
     color: "Preto",
     priceCents: 26990,
     description:
-      "Peça incluída na curadoria SAINT VALLE. Modelo, imagem original e disponibilidade de tamanhos aguardam confirmação no fornecedor.",
-    images: "[]",
-    sizes: "[]",
-    supplierUrl: null,
+      "Boné PRL preto com logo bordado. O fornecedor informa composição 100% algodão, lavagem à mão e tamanho único.",
+    images:
+      '["/products/bone-prl-classic-black-1.jpg", "/products/bone-prl-classic-black-2.jpg"]',
+    sizes: '["ÚNICO"]',
+    supplierUrl: "https://www.portaldrop.com.br/bone-prl-preto-8408",
     featured: false,
     bestseller: false,
     isNew: true,

@@ -34,10 +34,18 @@ describe("catálogo SAINT VALLE", () => {
     }
   });
 
-  it("não atribui fotos, tamanhos ou anúncios do fornecedor que não foram comprovados", () => {
+  it("só atribui fotos, tamanhos ou anúncios quando confirmados pelo fornecedor", () => {
     for (const item of requested) {
       const product = CATALOG.find(candidate => candidate.slug === item.slug);
-      expect(product).toMatchObject({ images: "[]", sizes: "[]", supplierUrl: null });
+      if (item.slug === "bone-prl-classic-black") {
+        expect(product).toMatchObject({
+          images: '["/products/bone-prl-classic-black-1.jpg", "/products/bone-prl-classic-black-2.jpg"]',
+          sizes: '["ÚNICO"]',
+          supplierUrl: "https://www.portaldrop.com.br/bone-prl-preto-8408",
+        });
+      } else {
+        expect(product).toMatchObject({ images: "[]", sizes: "[]", supplierUrl: null });
+      }
     }
   });
 

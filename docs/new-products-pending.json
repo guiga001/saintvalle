@@ -7,7 +7,15 @@
     "color": "Preto",
     "priceCents": 26990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CONFIRMADO_PORTALDROP",
+    "images": [
+      "/products/bone-prl-classic-black-1.jpg",
+      "/products/bone-prl-classic-black-2.jpg"
+    ],
+    "sizes": [
+      "ÚNICO"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/bone-prl-preto-8408"
   },
   {
     "slug": "bone-prl-essential-blue",
