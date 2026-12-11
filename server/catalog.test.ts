@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { CATALOG } from "../shared/catalog";
 import { CATEGORY_LIST } from "../shared/shop";
@@ -32,19 +33,28 @@ describe("catálogo SAINT VALLE", () => {
         active: item.active,
       });
     }
+
+    expect(requested.filter(item => item.active)).toHaveLength(27);
+    expect(requested.filter(item => !item.active).map(item => item.slug).sort()).toEqual([
+      "bone-prl-classic-blue",
+      "camiseta-reserva-essential-blue",
+      "slide-hugo-boss-pure-white",
+    ]);
   });
 
-  it("só atribui fotos, tamanhos ou anúncios quando confirmados pelo fornecedor", () => {
-    for (const item of requested) {
-      const product = CATALOG.find(candidate => candidate.slug === item.slug);
-      if (item.slug === "bone-prl-classic-black") {
-        expect(product).toMatchObject({
-          images: '["/products/bone-prl-classic-black-1.jpg", "/products/bone-prl-classic-black-2.jpg"]',
-          sizes: '["ÚNICO"]',
-          supplierUrl: "https://www.portaldrop.com.br/bone-prl-preto-8408",
-        });
-      } else {
-        expect(product).toMatchObject({ images: "[]", sizes: "[]", supplierUrl: null });
+  it("exige foto local e tamanho confirmado para cada produto ativo; não usa fotos genéricas", () => {
+    for (const item of requested.filter(candidate => candidate.active)) {
+      const product = CATALOG.find(candidate => candidate.slug === item.slug)!;
+      const images = JSON.parse(product.images) as string[];
+      const sizes = JSON.parse(product.sizes) as string[];
+      expect(images.length, item.slug).toBeGreaterThan(0);
+      expect(sizes.length, item.slug).toBeGreaterThan(0);
+      expect(product.supplierUrl, item.slug).toMatch(/^https:\/\/www\.portaldrop\.com\.br\//);
+      for (const image of images) {
+        expect(
+          existsSync(resolve(process.cwd(), "client/public", image.replace(/^\//, ""))),
+          `${item.slug}: ${image}`,
+        ).toBe(true);
       }
     }
   });

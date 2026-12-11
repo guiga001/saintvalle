@@ -24,8 +24,15 @@
     "brand": "Polo Ralph Lauren",
     "color": "Azul",
     "priceCents": 11990,
-    "active": false,
-    "status": "PENDENTE_DUPLICATA"
+    "active": true,
+    "status": "CADASTRADO",
+    "images": [
+      "/products/bone-prl-essential-blue-1.jpg"
+    ],
+    "sizes": [
+      "ÚNICO"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/bone-prl-azul-8380"
   },
   {
     "slug": "bone-prl-classic-blue",
@@ -35,7 +42,10 @@
     "color": "Azul",
     "priceCents": 26990,
     "active": false,
-    "status": "PENDENTE_DUPLICATA"
+    "status": "PENDENTE_DUPLICATA",
+    "images": [],
+    "sizes": [],
+    "supplierUrl": "https://www.portaldrop.com.br/bone-prl-azul-8380"
   },
   {
     "slug": "bermuda-prl-classic-blue",
@@ -45,7 +55,15 @@
     "color": "Azul",
     "priceCents": 11990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/bermuda-prl-classic-blue-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "GG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/bermuda-short-prl-azul-4087"
   },
   {
     "slug": "slide-hugo-boss-black-cream",
@@ -55,7 +73,15 @@
     "color": "Preto com creme",
     "priceCents": 11990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/slide-hugo-boss-black-cream-1.jpg"
+    ],
+    "sizes": [
+      "39/40",
+      "41/42"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/chinelo-slide-hb-preto-logo-creme-2336"
   },
   {
     "slug": "slide-hugo-boss-pure-white",
@@ -64,8 +90,11 @@
     "brand": "Hugo Boss",
     "color": "Branco",
     "priceCents": 11990,
-    "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "active": false,
+    "status": "OCULTO_ERRO_IMAGEM_PORTALDROP",
+    "images": [],
+    "sizes": [],
+    "supplierUrl": "https://www.portaldrop.com.br/chinelo-slide-hb-branco-2328"
   },
   {
     "slug": "calca-jeans-prl-classic-denim",
@@ -75,7 +104,19 @@
     "color": "Denim",
     "priceCents": 47990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/calca-jeans-prl-classic-denim-1.jpg"
+    ],
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/calca-jeans-prl-8869"
   },
   {
     "slug": "calca-jeans-diesel-essential-denim",
@@ -85,7 +126,14 @@
     "color": "Denim",
     "priceCents": 47990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/calca-jeans-diesel-essential-denim-1.jpg"
+    ],
+    "sizes": [
+      "44"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/calca-jeans-diesel-8236"
   },
   {
     "slug": "calca-jeans-tommy-hilfiger-classic-denim",
@@ -95,7 +143,14 @@
     "color": "Denim",
     "priceCents": 26990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/calca-jeans-tommy-hilfiger-classic-denim-1.jpg"
+    ],
+    "sizes": [
+      "44"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/calca-jeans-th-8240"
   },
   {
     "slug": "calca-jeans-armani-classic-denim",
@@ -105,7 +160,14 @@
     "color": "Denim",
     "priceCents": 26990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/calca-jeans-armani-classic-denim-1.jpg"
+    ],
+    "sizes": [
+      "44"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/calca-jeans-armani-8242"
   },
   {
     "slug": "calca-jeans-calvin-klein-classic-denim",
@@ -115,7 +177,14 @@
     "color": "Denim",
     "priceCents": 26990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/calca-jeans-calvin-klein-classic-denim-1.jpg"
+    ],
+    "sizes": [
+      "44"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/calca-jeans-ck-8226"
   },
   {
     "slug": "camiseta-calvin-klein-essential-off-white",
@@ -125,7 +194,18 @@
     "color": "Off white",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-calvin-klein-essential-off-white-1.jpg"
+    ],
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "EG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-ck-off-white-c-8344"
   },
   {
     "slug": "camiseta-calvin-klein-essential-red",
@@ -135,7 +215,14 @@
     "color": "Vermelho",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-calvin-klein-essential-red-1.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-ck-vermelho-a-5551"
   },
   {
     "slug": "camiseta-reserva-essential-blue",
@@ -144,8 +231,11 @@
     "brand": "Reserva",
     "color": "Azul",
     "priceCents": 15990,
-    "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "active": false,
+    "status": "ESGOTADO_PORTALDROP",
+    "images": [],
+    "sizes": [],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-rsv-azul-c-5922"
   },
   {
     "slug": "camiseta-lacoste-essential-red",
@@ -155,7 +245,15 @@
     "color": "Vermelho",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-lacoste-essential-red-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "G"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-lct-vermelho-c-4807"
   },
   {
     "slug": "camiseta-prl-essential-khaki",
@@ -165,7 +263,14 @@
     "color": "Khaki",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-prl-essential-khaki-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-prl-caqui-b-3300"
   },
   {
     "slug": "camiseta-armani-essential-blue",
@@ -174,8 +279,15 @@
     "brand": "Armani",
     "color": "Azul",
     "priceCents": 15990,
-    "active": false,
-    "status": "PENDENTE_DUPLICATA"
+    "active": true,
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-armani-essential-blue-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-armani-azul-c-8435"
   },
   {
     "slug": "camiseta-prl-essential-black",
@@ -185,7 +297,16 @@
     "color": "Preto",
     "priceCents": 17990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-prl-essential-black-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "GG",
+      "EG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-prl-preto-c-8449"
   },
   {
     "slug": "camiseta-aramis-essential-black",
@@ -195,7 +316,15 @@
     "color": "Preto",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-aramis-essential-black-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "EG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-aramis-preto-c-8431"
   },
   {
     "slug": "camiseta-prl-essential-blue",
@@ -205,7 +334,14 @@
     "color": "Azul",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-prl-essential-blue-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-prl-azul-c-7173"
   },
   {
     "slug": "camiseta-zara-essential-green",
@@ -215,7 +351,14 @@
     "color": "Verde",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-zara-essential-green-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-zara-verde-c-7200"
   },
   {
     "slug": "camiseta-zara-essential-grey",
@@ -225,7 +368,14 @@
     "color": "Cinza",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-zara-essential-grey-1.jpg"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-zara-cinza-c-7204"
   },
   {
     "slug": "camiseta-tommy-hilfiger-essential-grey",
@@ -235,7 +385,14 @@
     "color": "Cinza",
     "priceCents": 15990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/camiseta-tommy-hilfiger-essential-grey-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/camiseta-th-cinza-c-7162"
   },
   {
     "slug": "sueter-prl-classic-black",
@@ -245,7 +402,15 @@
     "color": "Preto",
     "priceCents": 47990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-prl-classic-black-1.jpg"
+    ],
+    "sizes": [
+      "P",
+      "G"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-prl-preto-8283"
   },
   {
     "slug": "sueter-lacoste-classic-blue",
@@ -255,7 +420,14 @@
     "color": "Azul",
     "priceCents": 29990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-lacoste-classic-blue-1.jpg"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-lct-azul-2106"
   },
   {
     "slug": "sueter-lacoste-classic-red",
@@ -265,7 +437,14 @@
     "color": "Vermelho",
     "priceCents": 28990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-lacoste-classic-red-1.jpg"
+    ],
+    "sizes": [
+      "G"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-lct-vermelho-7295"
   },
   {
     "slug": "sueter-reserva-classic-black",
@@ -275,7 +454,15 @@
     "color": "Preto",
     "priceCents": 47990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-reserva-classic-black-1.jpg"
+    ],
+    "sizes": [
+      "P",
+      "M"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-rsv-preto-8260"
   },
   {
     "slug": "sueter-tommy-hilfiger-classic-black",
@@ -285,7 +472,15 @@
     "color": "Preto",
     "priceCents": 28990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-tommy-hilfiger-classic-black-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "G"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-th-preto-8292"
   },
   {
     "slug": "sueter-hugo-boss-essential-white",
@@ -295,7 +490,14 @@
     "color": "Branco",
     "priceCents": 79990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/sueter-hugo-boss-essential-white-1.jpg"
+    ],
+    "sizes": [
+      "GG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/sueter-hb-branco-dfc-7241"
   },
   {
     "slug": "moletom-hugo-boss-essential-red",
@@ -305,6 +507,15 @@
     "color": "Vermelho",
     "priceCents": 61990,
     "active": true,
-    "status": "PENDENTE_IMAGEM_E_TAMANHOS"
+    "status": "CADASTRADO",
+    "images": [
+      "/products/moletom-hugo-boss-essential-red-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "G",
+      "GG"
+    ],
+    "supplierUrl": "https://www.portaldrop.com.br/blusa-moletom-hb-vermelho-4421"
   }
 ]
