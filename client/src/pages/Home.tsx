@@ -6,6 +6,7 @@ import { ProductGrid, Reveal, SectionHeading } from "@/components/shop/Section";
 import { BRAND, CATEGORY_LIST, WHATSAPP_URL } from "@shared/shop";
 import { trpc } from "@/lib/trpc";
 import type { ProductDto } from "@/lib/types";
+import { getFallbackProducts } from "@/lib/catalogFallback";
 
 const HERO = "/campaign/home-hero.webp";
 const IDENTITY = "/campaign/brand-identity.webp";
@@ -24,7 +25,7 @@ function ProductSkeleton() {
 export default function Home() {
   const { data: products, isLoading } = trpc.catalog.list.useQuery({ limit: 40 });
 
-  const list = (products ?? []) as ProductDto[];
+  const list = products?.length ? (products as ProductDto[]) : getFallbackProducts({ limit: 40 });
   const featured = list.filter(p => p.featured).slice(0, 4);
   const bestsellers = list.filter(p => p.bestseller).slice(0, 4);
   const news = list.filter(p => p.isNew).slice(0, 4);

@@ -6,6 +6,7 @@ import { ProductGrid, Reveal } from "./Section";
 import { CATEGORY_LIST, type CategorySlug } from "@shared/shop";
 import { trpc } from "@/lib/trpc";
 import type { ProductDto } from "@/lib/types";
+import { getFallbackBrands, getFallbackProducts } from "@/lib/catalogFallback";
 
 type SortValue = "featured" | "bestseller" | "price-asc" | "price-desc" | "newest" | "name";
 
@@ -79,14 +80,18 @@ export default function CatalogView({ category, title, overline, description }: 
   const { data: brands } = trpc.catalog.brands.useQuery({ category });
 
   const products = useMemo(() => {
-    let list = (data ?? []) as ProductDto[];
+    let list = data?.length
+      ? (data as ProductDto[])
+      : getFallbackProducts({ q: query.trim() || undefined, category, brand: brand || undefined, sort: sort === "bestseller" ? "featured" : sort });
     if (sort === "bestseller") list = list.filter(p => p.bestseller);
     if (price) {
       const [min, max] = price.split("-").map(Number);
       list = list.filter(p => p.priceCents >= min && p.priceCents <= max);
     }
     return list;
-  }, [data, sort, price]);
+  }, [data, query, category, brand, sort, price]);
+
+  const visibleBrands = brands?.length ? brands : getFallbackBrands(category);
 
   const activeFilters = [brand, price].filter(Boolean).length;
   const clearAll = () => {
@@ -138,7 +143,7 @@ export default function CatalogView({ category, title, overline, description }: 
               Todas as marcas
             </button>
           </li>
-          {(brands ?? []).map(b => (
+          {visibleBrands.map(b => (
             <li key={b.brand}>
               <button
                 type="button"

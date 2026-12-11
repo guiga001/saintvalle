@@ -9,6 +9,7 @@ import { whatsAppRawLink } from "@/lib/cart";
 import { formatPrice, installmentLabel } from "@/lib/format";
 import { trpc } from "@/lib/trpc";
 import type { ProductDto } from "@/lib/types";
+import { FALLBACK_CATALOG } from "@/lib/catalogFallback";
 import { CATEGORY_LABEL } from "@shared/shop";
 import NotFound from "./NotFound";
 
@@ -26,7 +27,12 @@ export default function ProductDetail() {
     { enabled: Boolean(params.slug) },
   );
 
-  const product = data as ProductDto | undefined;
+  const product = (data as ProductDto | undefined) ?? FALLBACK_CATALOG.find(item => item.slug === params.slug);
+  const relatedProducts = related?.length
+    ? related
+    : product
+      ? FALLBACK_CATALOG.filter(item => item.category === product.category && item.slug !== product.slug).slice(0, 4)
+      : [];
   const [activeImage, setActiveImage] = useState(0);
   const [size, setSize] = useState<string>("");
   const [quantity, setQuantity] = useState(1);
@@ -98,7 +104,7 @@ export default function ProductDetail() {
     );
   }
 
-  if (isError || !product) return <NotFound />;
+  if (!product) return <NotFound />;
 
   const handleAdd = () => {
     if (!size) {
@@ -312,13 +318,13 @@ export default function ProductDetail() {
         </div>
       </section>
 
-      {related && related.length > 0 && (
+      {relatedProducts.length > 0 && (
         <section className="border-t border-line">
           <div className="container py-16">
             <SectionHeading overline="Combina com" title="Você também pode gostar" href="/produtos" />
             <div className="mt-10">
               <ProductGrid>
-                {(related as ProductDto[]).map((p, i) => (
+                {(relatedProducts as ProductDto[]).map((p, i) => (
                   <Reveal key={p.id} delay={i * 60}>
                     <ProductCard product={p} />
                   </Reveal>

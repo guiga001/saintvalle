@@ -3,6 +3,7 @@ import { useLocation } from "wouter";
 import { X, ArrowRight } from "lucide-react";
 import { trpc } from "@/lib/trpc";
 import { formatPrice } from "@/lib/format";
+import { getFallbackProducts } from "@/lib/catalogFallback";
 
 export default function SearchPanel({ onClose }: { onClose: () => void }) {
   const [term, setTerm] = useState("");
@@ -33,7 +34,10 @@ export default function SearchPanel({ onClose }: { onClose: () => void }) {
     { enabled: debounced.length >= 2 },
   );
 
-  const results = useMemo(() => (debounced.length >= 2 ? data ?? [] : []), [data, debounced]);
+  const results = useMemo(() => {
+    if (debounced.length < 2) return [];
+    return data?.length ? data : getFallbackProducts({ q: debounced, limit: 6 });
+  }, [data, debounced]);
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
