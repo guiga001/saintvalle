@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "SAINT VALLE — Boutique de moda masculina" },
+    { "path": "/produtos", "title": "Todos os produtos" },
+    { "path": "/categoria/:slug", "title": "Categoria" },
+    { "path": "/produto/:slug", "title": "Produto" },
+    { "path": "/sacola", "title": "Sacola" },
+    { "path": "/sobre", "title": "Nossa identidade" },
+    { "path": "/politicas", "title": "Políticas da loja" },
+    { "path": "/admin", "title": "Painel administrativo" }
+  ]
+}
