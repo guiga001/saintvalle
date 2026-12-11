@@ -4,6 +4,7 @@ import Seo from "@/components/Seo";
 import ProductCard from "@/components/shop/ProductCard";
 import { ProductGrid, Reveal, SectionHeading } from "@/components/shop/Section";
 import { BRAND, CATEGORY_LIST, WHATSAPP_URL } from "@shared/shop";
+import type { CategorySlug } from "@shared/shop";
 import { trpc } from "@/lib/trpc";
 import type { ProductDto } from "@/lib/types";
 import { getFallbackProducts } from "@/lib/catalogFallback";
@@ -11,6 +12,16 @@ import { getFallbackProducts } from "@/lib/catalogFallback";
 const HERO = "/campaign/home-hero.webp";
 const IDENTITY = "/campaign/brand-identity.webp";
 const EDITORIAL = "/campaign/editorial.webp";
+const CATEGORY_IMAGES: Record<CategorySlug, string> = {
+  bones: "/products/bone-prl-classic-bege-claro-1.webp",
+  bermudas: "/products/bermuda-prl-classic-red-1.webp",
+  slides: "/products/slide-armani-classic-beige-1.webp",
+  jeans: "/products/calca-jeans-prl-classic-denim-1.jpg",
+  camisetas: "/products/camiseta-reserva-classic-red-1.webp",
+  polos: "/products/polo-hugo-boss-classic-red-1.webp",
+  sueteres: "/products/sueter-prl-classic-black-1.jpg",
+  moletons: "/products/moletom-hugo-boss-essential-red-1.jpg",
+};
 
 function ProductSkeleton() {
   return (
@@ -29,8 +40,6 @@ export default function Home() {
   const featured = list.filter(p => p.featured).slice(0, 4);
   const bestsellers = list.filter(p => p.bestseller).slice(0, 4);
   const news = list.filter(p => p.isNew).slice(0, 4);
-
-  const categoryImage = (slug: string) => list.find(p => p.category === slug)?.images[0];
 
   return (
     <>
@@ -166,7 +175,7 @@ export default function Home() {
           </Reveal>
           <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
             {CATEGORY_LIST.map((category, i) => {
-              const image = categoryImage(category.slug);
+              const image = CATEGORY_IMAGES[category.slug];
               return (
                 <Reveal key={category.slug} delay={i * 60}>
                   <Link href={`/categoria/${category.slug}`} className="group block">
