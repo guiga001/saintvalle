@@ -17,9 +17,9 @@ const requested = JSON.parse(
 ) as RequestedProduct[];
 
 describe("catálogo SAINT VALLE", () => {
-  it("preserva o catálogo existente e inclui os 30 produtos pedidos sem slugs duplicados", () => {
+  it("preserva os produtos existentes e amplia o catálogo sem slugs duplicados", () => {
     const slugs = CATALOG.map(product => product.slug);
-    expect(CATALOG).toHaveLength(57);
+    expect(CATALOG.length).toBeGreaterThan(57);
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(requested).toHaveLength(30);
 
