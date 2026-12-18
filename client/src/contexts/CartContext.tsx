@@ -82,6 +82,8 @@ export function CartProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const clear = useCallback(() => setLines([]), []);
+  const openCart = useCallback(() => setIsOpen(true), []);
+  const closeCart = useCallback(() => setIsOpen(false), []);
 
   const value = useMemo<CartContextValue>(
     () => ({
@@ -89,14 +91,14 @@ export function CartProvider({ children }: { children: ReactNode }) {
       count: cartCount(lines),
       subtotalCents: cartSubtotal(lines),
       isOpen,
-      openCart: () => setIsOpen(true),
-      closeCart: () => setIsOpen(false),
+      openCart,
+      closeCart,
       addLine,
       removeLine,
       setQuantity,
       clear,
     }),
-    [lines, isOpen, addLine, removeLine, setQuantity, clear],
+    [lines, isOpen, openCart, closeCart, addLine, removeLine, setQuantity, clear],
   );
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
